@@ -1,0 +1,1 @@
+Please refer to the wiki page under [OPEnSLab GitHub Homepage](https://github.com/OPEnSLab-OSU/OPEnS-Lab-Home/wiki/eDNA-updates) for project development and updates.
